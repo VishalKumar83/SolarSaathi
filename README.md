@@ -83,7 +83,7 @@ brief. Download the scheme guidelines and FAQ PDFs from pmsuryaghar.gov.in / mnr
 - Net metering with surplus credited at Rs 3/kWh, 0.5%/yr panel ageing, 3%/yr tariff rise, 25-year life,
   90% rooftop factor vs a utility plant. All editable in the app or `finance.py`.
 
-## Limitations (good interview material)
+## Limitations 
 
 - The plant data is 34 days in May–June 2020, so it has no seasons. The model only learns the
   physics (sun + heat → power); NASA's multi-year data supplies the seasons for each city.
