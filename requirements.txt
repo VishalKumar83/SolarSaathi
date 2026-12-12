@@ -1,0 +1,9 @@
+streamlit>=1.68
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+joblib>=1.4
+requests>=2.32
+pypdf>=5.0
+anthropic>=2.20
+pytest>=8.0

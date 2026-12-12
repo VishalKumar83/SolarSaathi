@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/nasa_cache/
+.streamlit/secrets.toml
+.pytest_cache/
+data/kaggle/
+.claude/
